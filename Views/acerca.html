@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Proyecto</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-rbsA2VBKQhggwzxH7pPCaAqO46MgnOM80zW1RWuH61DGLwZJEdK2Kadq2F9CUG65" crossorigin="anonymous">
+    <link href="../assets/css/Estilos.css" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+    
+        <nav class="navbar navbar-expand-lg navbar-dark bg-dark"> 
+            <div class="container-fluid">
+              <a class="navbar-brand" href="#">
+              <img src="../assets/images/Anonymous_Flaming_soccer_ball.svg" alt="balon" width="50" height="50">
+              </a>     
+              <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+              </button>
+              <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                  <li class="nav-item">
+                    <a class="nav-link active" aria-current="page" href="./index.html">Home</a>
+                  </li>
+                  <li class="nav-item">
+                    <a class="nav-link" href="./acerca.html">Acerca de mi</a>
+                  </li>
+                  <li class="nav-item">
+                    <a class="nav-link" href="./blog.html">Blog</a>
+                  </li>
+                  <li class="nav-item">
+                    <a class="nav-link" href="./contacto.html">Contacto</a>
+                  </li>
+                </ul>
+                <ul>
+                    <li>
+                        <button type="button" class="btn btn-outline-light me-2" data-bs-toggle="modal" data-bs-target="#modalSesion">
+                            Iniciar Sesion
+                        </button>
+                        
+                        <!-- Modal -->
+                        <div class="modal fade" id="modalSesion" tabindex="-1" aria-labelledby="modalSesion" aria-hidden="true">
+                            <div class="modal-dialog">
+                            <div class="modal-content">
+                                <div class="modal-header">
+                                <h1 class="modal-title fs-5" id="modalSesion">Iniciar Sesión</h1>
+                                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                                </div>
+                                <div class="modal-body">
+                                
+                                    <div class="login" id="formulario">
+                                        <form method="post">
+                                            <h1 class="centrado">Inicio de sesion <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24"><path fill-rule="evenodd" d="M12 2.5a5.5 5.5 0 00-3.096 10.047 9.005 9.005 0 00-5.9 8.18.75.75 0 001.5.045 7.5 7.5 0 0114.993 0 .75.75 0 101.499-.044 9.005 9.005 0 00-5.9-8.181A5.5 5.5 0 0012 2.5zM8 8a4 4 0 118 0 4 4 0 01-8 0z"></path></svg></h1>
+                                            
+                                                <div class="username">
+                                                    <input type="text" required>
+                                                    <label>Nombre de usuario</label>
+                                                </div>
+                                                <div class="username">
+                                                    <input type="password" required>
+                                                    <label>Contraseña</label>
+                                                </div>
+                                                <div class="recordar"> ¿Olvidó su contraseña? </div>
+                                                <input type="submit" value="Iniciar">
+                                                <div class="registrarse text-black">
+                                                    Quiero <a href="#">registrarme</a>.
+                                                </div>
+                                        </form>
+                                    </div>
+                                </div>
+                                <div class="modal-footer"> 
+                                </div>
+                            </div>
+                            </div>
+                        </div>
+                    </li>
+                </ul>
+                <ul>
+                    <li>
+                        <button type="button" class="btn btn-warning" data-bs-toggle="modal" data-bs-target="#modalRegistro">
+                            Registrarse
+                        </button>
+                        
+                        <!-- Modal -->
+                        <div class="modal fade" id="modalRegistro" tabindex="-1" aria-labelledby="modalRegistro" aria-hidden="true">
+                            <div class="modal-dialog">
+                            <div class="modal-content">
+                                <div class="modal-header">
+                                <h1 class="modal-title fs-5" id="modalRegistro">Registro</h1>
+                                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                                </div>
+                                <div class="modal-body">
+                                    
+                                    <div class="bloque2">
+                                        <form class="row g-3">
+                                            <h1>Registrarse <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24"><path fill-rule="evenodd" d="M12 1.25c-2.487 0-4.774.402-6.466 1.079-.844.337-1.577.758-2.112 1.264C2.886 4.1 2.5 4.744 2.5 5.5v12.987l.026.013H2.5c0 .756.386 1.4.922 1.907.535.506 1.268.927 2.112 1.264 1.692.677 3.979 1.079 6.466 1.079s4.773-.402 6.466-1.079c.844-.337 1.577-.758 2.112-1.264.536-.507.922-1.151.922-1.907h-.026l.026-.013V5.5c0-.756-.386-1.4-.922-1.907-.535-.506-1.268-.927-2.112-1.264C16.773 1.652 14.487 1.25 12 1.25zM4 5.5c0-.21.104-.487.453-.817.35-.332.899-.666 1.638-.962C7.566 3.131 9.655 2.75 12 2.75c2.345 0 4.434.382 5.909.971.74.296 1.287.63 1.638.962.35.33.453.606.453.817 0 .21-.104.487-.453.817-.35.332-.899.666-1.638.962-1.475.59-3.564.971-5.909.971-2.345 0-4.434-.382-5.909-.971-.74-.296-1.287-.63-1.638-.962C4.103 5.987 4 5.711 4 5.5zM20 12V7.871a7.842 7.842 0 01-1.534.8C16.773 9.348 14.487 9.75 12 9.75s-4.774-.402-6.466-1.079A7.843 7.843 0 014 7.871V12c0 .21.104.487.453.817.35.332.899.666 1.638.961 1.475.59 3.564.972 5.909.972 2.345 0 4.434-.382 5.909-.972.74-.295 1.287-.629 1.638-.96.35-.33.453-.607.453-.818zM4 14.371c.443.305.963.572 1.534.8 1.692.677 3.979 1.079 6.466 1.079s4.773-.402 6.466-1.079a7.842 7.842 0 001.534-.8v4.116l.013.013H20c0 .21-.104.487-.453.817-.35.332-.899.666-1.638.962-1.475.59-3.564.971-5.909.971-2.345 0-4.434-.382-5.909-.971-.74-.296-1.287-.63-1.638-.962-.35-.33-.453-.606-.453-.817h-.013L4 18.487V14.37z"></path></svg></h1>
+                                            <div class="col-md-6">
+                                            <label for="inputEmail4" class="form-label">E-mail</label>
+                                            <input type="email" class="form-control" id="inputEmail4">
+                                            </div>
+                                            <div class="col-md-6">
+                                            <label for="inputPassword4" class="form-label">Contraseña</label>
+                                            <input type="password" class="form-control" id="inputPassword4">
+                                            </div>
+                                            <div class="col-12">
+                                            <label for="inputAddress" class="form-label">Dirección</label>
+                                            <input type="text" class="form-control" id="inputAddress" placeholder="">
+                                            </div>
+                                            <div class="col-12">
+                                            <label for="inputAddress2" class="form-label">Dirección 2</label>
+                                            <input type="text" class="form-control" id="inputAddress2" placeholder="">
+                                            </div>
+                                            <div class="col-md-6">
+                                            <label for="inputCity" class="form-label">Ciudad</label>
+                                            <input type="text" class="form-control" id="inputCity">
+                                            </div>
+                                            <div class="col-md-4">
+                                            <label for="inputState" class="form-label">Estado</label>
+                                            <select id="inputState" class="form-select">
+                                                <option selected>Elegir...</option>
+                                                <option>...</option>
+                                            </select>
+                                            </div>
+                                            <div class="col-md-2">
+                                            <label for="inputZip" class="form-label">Codigo P.</label>
+                                            <input type="text" class="form-control" id="inputZip">
+                                            </div>
+                                            <div class="col-12">
+                                            <div class="form-check">
+                                                <input class="form-check-input" type="checkbox" id="gridCheck">
+                                                <label class="form-check-label" for="gridCheck">
+                                                Confirmar
+                                                </label>
+                                            </div>
+                                            </div>
+                                            <div class="col-12">
+                                                <button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#exampleModal">
+                                                    ¡Registrarse! <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24"><path d="M8.456 14.494a.75.75 0 011.068.17 3.08 3.08 0 00.572.492A3.381 3.381 0 0012 15.72c.855 0 1.487-.283 1.904-.562a3.081 3.081 0 00.572-.492l.021-.026a.75.75 0 011.197.905l-.027.034c-.013.016-.03.038-.052.063-.044.05-.105.119-.184.198a4.569 4.569 0 01-.695.566A4.88 4.88 0 0112 17.22a4.88 4.88 0 01-2.736-.814 4.57 4.57 0 01-.695-.566 3.253 3.253 0 01-.236-.261c-.259-.332-.223-.824.123-1.084z"></path><path fill-rule="evenodd" d="M12 1C5.925 1 1 5.925 1 12s4.925 11 11 11 11-4.925 11-11S18.075 1 12 1zM2.5 12a9.5 9.5 0 1119 0 9.5 9.5 0 01-19 0z"></path><path d="M9 10.75a1.25 1.25 0 11-2.5 0 1.25 1.25 0 012.5 0zM16.25 12a1.25 1.25 0 100-2.5 1.25 1.25 0 000 2.5z"></path></svg>
+                                                </button>
+                                                
+                                            </div>
+                                        </form>
+                                    </div>
+                                </div>
+
+                            </div>
+                            </div>
+                        </div>
+                    
+                    </li>
+                </ul>
+               </div>
+            </div>
+        </nav>
+        
+
+        <div class="tituloAcerca my-auto text-center">
+            <p>Acerca de mi</p>
+        </div>
+        <div class="contenido1">
+            <div class="contenido1-anidado">
+                    <div class="row">
+                        <h1 class="centrado"><em>Manuel Peña Escontrela</em></h1>
+                        <div class="col-md-6 text-center my-auto">
+                            <img src="../assets/images/peña.jpg" alt="peña">
+                        </div>
+                        <div class="col-md-6">
+                            <p>Tambien conocido como Manolo Peña, nació en Lugo, España el 18 de diciembre de 1965 y falleció de cancer, en Ponferrada, España el 13 de noviembre de 2012 a la corta edad de 46 años</p>
+                            <p>Nació en Lugo, aunque se estableció durante su infancia en Toral de los Vados (León), y en sus últimos días de vida en El Bierzo y se dedicaba al ámbito financiero.</p>
+                            <p>A lo largo de 10 temporadas, acumuló un total de 189 partidos y 27 goles en la liga, con Valladolid y Zaragoza</p>
+                    
+                            <p>Durante su camino como futbolista, estuvo en diferentes equipos, entre los que podemos destacar los siguientes: </p>
+                    
+                            <table>
+                                <thead>
+                                    <tr>
+                                        <th>Club</th>
+                                        <th>Año</th>
+                                    </tr>
+                        
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td>Real Valladolid F.C.</td>
+                                        <td>1983-1990</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Real Zaragoza</td>
+                                        <td>1990-1993</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Cadiz C.F.</td>
+                                        <td>1993-1994</td>
+                                    </tr>
+                                    <tr>
+                                        <td>S.D. Ponferradina</td>
+                                        <td>1999-2000</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                    
+                            <p>Tal como se puede observar en la tabla anterior, su debut fue con el Real Valladolid, e incluso personas como Josean Moreno (2020), en su redacción <a href="https://futbolyalgoquecontar.home.blog/2020/03/26/manolo-pena-inolvidable/"target="_blank">"Eterno e inolvidable, Manolo Peña"</a> menciona que incluso
+                                le dio suerte a dicho equipo. Llegó en 1984, justamente el año de la Copa de la Liga. Y que, aunque no llegó a jugar ese torneo, si estuvo presente en cinco partidos de la liga regular.</p>
+                        
+                            
+                            
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+
+
+        <div class="div-videos">
+            <h2 class="centrado"> Pasatiempos  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24"><path fill-rule="evenodd" d="M5.09 10.121A5.252 5.252 0 011 5V3.75C1 2.784 1.784 2 2.75 2h2.364c.236-.586.81-1 1.48-1h10.812c.67 0 1.244.414 1.48 1h2.489c.966 0 1.75.784 1.75 1.75V5a5.252 5.252 0 01-4.219 5.149 7.01 7.01 0 01-4.644 5.478l.231 3.003a.326.326 0 00.034.031c.079.065.303.203.836.282.838.124 1.637.81 1.637 1.807v.75h2.25a.75.75 0 010 1.5H4.75a.75.75 0 010-1.5H7v-.75c0-.996.8-1.683 1.637-1.807.533-.08.757-.217.836-.282a.334.334 0 00.034-.031l.231-3.003A7.01 7.01 0 015.09 10.12zM5 3.5H2.75a.25.25 0 00-.25.25V5A3.752 3.752 0 005 8.537V3.5zm6.217 12.457l-.215 2.793-.001.021-.003.043a1.203 1.203 0 01-.022.147c-.05.237-.194.567-.553.86-.348.286-.853.5-1.566.605a.482.482 0 00-.274.136.265.265 0 00-.083.188v.75h7v-.75a.265.265 0 00-.083-.188.483.483 0 00-.274-.136c-.713-.105-1.218-.32-1.567-.604-.358-.294-.502-.624-.552-.86a1.203 1.203 0 01-.025-.19l-.001-.022-.215-2.793a7.076 7.076 0 01-1.566 0zM19 8.578V3.5h2.375a.25.25 0 01.25.25V5c0 1.68-1.104 3.1-2.625 3.578zM6.5 2.594c0-.052.042-.094.094-.094h10.812c.052 0 .094.042.094.094V9a5.5 5.5 0 11-11 0V2.594z"></path></svg></h2>
+            <p>Obviamente al ser un jugador de futbol, uno de sus mayores pasatiempos es el futbol, pero no solo un pasatiempo, si no mas bien una pasión.</p>
+            <p>Otro de sus pasatiempos era salir a correr, pues es lo que le daba una buena condición fisica en la cancha, además que se presume que era muy veloz.</p>
+            <p>El futbol era muy importante para él, pero para entender mejor el por qué le gustaba tanto, basta con remontarnos a la historia: </p>
+            <div class="row">
+                <div class="col">
+                    <div class="ratio ratio-16x9">
+                        <iframe width="560" height="315" src="https://www.youtube.com/embed/SgQSLh7cUcI" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="ratio ratio-16x9">
+                        <iframe width="560" height="315" src="https://www.youtube.com/embed/YOODMvGmplk" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                    </div>  
+                </div>
+            </div>  
+        </div>
+        
+
+
+        <div class="row">
+            <div class="col">
+                <div class="contenido3">
+                    <h2 class="centrado">Datos sobre Manuel Peña</h2>
+                    <p>Algunos datos interesantes sobre Manuel Peña Escontrela son los siguientes: </p>
+                    <ol type='A'>
+                        <li>Estatura: 1.81 m</li>
+                        <li>Peso: 79 kg</li>
+                        <li>Posición en la cancha: delantero</li>
+                        <li>Nacimiento: Lugo, España 1965</li>
+                        <li>Cumpleaños: 18 de diciembre</li>
+                    </ol>
+                </div>
+            </div>
+            <div class="col">
+                <div class="contenido4">
+                    <h2 class="centrado"> El primer "pucelazo"</h1>
+                    <p>Manuel Peña Escontrela fue el autor del primer "pucelazo", es decir, la primera victoria del equipo vallisoletano en el Camp Nou (2-4).</p>
+                    <p>Y algunas cosas interesantes fueron las siguientes: </p>
+                    <ul>
+                        <li>Dicho partido se jugó el 18 de diciembre, en 1987, día de su cumpleaños.</li>
+                        <li>Una temporada despues disputó la final de la Copa ante el Real Madrid.</li>
+                        <li>Manuel fue subcampeón del mundo sub'20 con la selección Española en Rusia.</li>
+                        <li>Manuel vistió quince veces la camiseta de la selección española sub'18, sub'21 y olímpica.</li>
+                    </ul>
+                   
+                </div>
+            </div>
+        </div>
+
+        <div class="contenido5">
+            <p>Manuel siempre mencionaba que fue para él <em>"inolvidable"</em>, ya que además de ser, casualmente, su cumpleaños, fue su <strong>mejor partido en Primera</strong>. Aquella tarde fue el autor de tres de los cuatro goles del conjunto vallisoletano</p>
+            <p>Cantatore lo eligió aquella tarde para formar parte del once titular junto con Fenoy, Torrecilla, Lemos, Manolo Hierro, Moreno, Gonzalo, Fernando Hierro, Minguela, Moya y Endika. Fueron tres goles en 18 minutos, para firmar su primer triplete en Primera, y escribir su nombre en la historia.</p>
+        </div>
+        <div id="carouselExampleCaptions" class="carousel slide" data-bs-ride="false">
+            <div class="carousel-indicators">
+            <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+            <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="1" aria-label="Slide 2"></button>
+            <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="2" aria-label="Slide 3"></button>
+            </div>
+            <div class="carousel-inner">
+            <div class="carousel-item active">
+                <img src="../assets/images/campNou.jpg" class="d-block w-100" alt="campNouBarcelona">
+                <div class="carousel-caption d-none d-md-block">
+                <h5>Estadio de futbol Camp Nou</h5>
+                <p>Uno de los estadios en los que jugó Manuel Peña en 1987, el Camp Nou, donde ahora golean Messi o Iniesta.</p>
+                </div>
+            </div>
+            <div class="carousel-item">
+                <img src="../assets/images/equipo.jpg" class="d-block w-100" alt="maradona">
+                <div class="carousel-caption d-none d-md-block">
+                <h5>Foto de Manuel Peña en su equipo Real Valladolid</h5>
+                <p>Una foto muy iconica, en el que se puede ver al equipo del Real Valladolid.</p>
+                </div>
+            </div>
+            <div class="carousel-item">
+                <img src="../assets/images/presentacion.jpg" class="d-block w-100" alt="presentacion">
+                <div class="carousel-caption d-none d-md-block">
+                <h5>Presentación del equipo en la temporada 85/86</h5>
+                <p>Peña se encuentra en la parte izquierda de arriba entre sus compañeros, Rodri y Moré</p>
+                </div>
+            </div>
+            </div>
+            <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Previous</span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="next">
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Next</span>
+            </button>
+        </div>
+
+        
+
+
+
+        <div id="fuentes">
+            <h2 class="centrado">Fuentes  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24"><path d="M15.03 8.28a.75.75 0 00-1.06-1.06l-5.22 5.22-2.22-2.22a.75.75 0 10-1.06 1.06l2.75 2.75a.75.75 0 001.06 0l5.75-5.75z"></path><path fill-rule="evenodd" d="M0 10.5C0 4.701 4.701 0 10.5 0S21 4.701 21 10.5c0 2.63-.967 5.033-2.564 6.875l4.344 4.345a.75.75 0 11-1.06 1.06l-4.345-4.344A10.459 10.459 0 0110.5 21C4.701 21 0 16.299 0 10.5zm10.5-9a9 9 0 100 18 9 9 0 000-18z"></path></svg></h2>
+
+            <p>Josean Moreno.(2020). Eterno e inolvidable, Manolo Peña. Disponible en: <a href="https://futbolyalgoquecontar.home.blog/2020/03/26/manolo-pena-inolvidable/" target="_blank"> https://futbolyalgoquecontar.home.blog/2020/03/26/manolo-pena-inolvidable/</a></p>
+            <p>El Mundo.(2012).Muere Manolo Peña, el autor del 'pucelazo' al marcar tres goles en el Camp Nou. Disponible en: <a href="https://www.elmundo.es/elmundo/2012/11/13/castillayleon/1352822496.html"target="_blank">https://www.elmundo.es/elmundo/2012/11/13/castillayleon/1352822496.html</a></p>
+            <p>El Periodico de Aragón.(2012).Fallece Manolo Peña, ex jugador del Real Zaragoza. Disponible en: <a href="https://www.elperiodicodearagon.com/deportes/2012/11/13/fallece-manolo-pena-ex-jugador-47474793.html"target="_blank">https://www.elperiodicodearagon.com/deportes/2012/11/13/fallece-manolo-pena-ex-jugador-47474793.html</a></p>
+            <p>Licencias imagenes CC:</p>
+            
+            <a href="https://www.publicdomainpictures.net/es/view-image.php?image=434430&picture=camp-nou-barcelona"target="_blank">https://www.publicdomainpictures.net/es/view-image.php?image=434430&picture=camp-nou-barcelona</a>
+        </div>
+
+
+        <!--Footer-->
+        <div class="footer">
+            <div class="container-fluid">
+                <div class="row p-5 bg-dark text-white">
+
+                    <div class="col">
+                        
+                        <p>Redes sociales</p>
+                        <a href="https://twitter.com/RealZaragoza?ref_src=twsrc%5Egoogle%7Ctwcamp%5Eserp%7Ctwgr%5Eauthor" target="_blank"><svg xmlns="http://www.w3.org/2000/svg"  fill="currentColor" class="bi bi-twitter icon-twitter" viewBox="0 0 16 16"><path d="M5.026 15c6.038 0 9.341-5.003 9.341-9.334 0-.14 0-.282-.006-.422A6.685 6.685 0 0 0 16 3.542a6.658 6.658 0 0 1-1.889.518 3.301 3.301 0 0 0 1.447-1.817 6.533 6.533 0 0 1-2.087.793A3.286 3.286 0 0 0 7.875 6.03a9.325 9.325 0 0 1-6.767-3.429 3.289 3.289 0 0 0 1.018 4.382A3.323 3.323 0 0 1 .64 6.575v.045a3.288 3.288 0 0 0 2.632 3.218 3.203 3.203 0 0 1-.865.115 3.23 3.23 0 0 1-.614-.057 3.283 3.283 0 0 0 3.067 2.277A6.588 6.588 0 0 1 .78 13.58a6.32 6.32 0 0 1-.78-.045A9.344 9.344 0 0 0 5.026 15z"/></svg></a>
+                        <a href="https://es-la.facebook.com/RealZaragozaOficial/" target="_blank"><svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" class="bi bi-facebook icon-facebook" viewBox="0 0 16 16"><path d="M16 8.049c0-4.446-3.582-8.05-8-8.05C3.58 0-.002 3.603-.002 8.05c0 4.017 2.926 7.347 6.75 7.951v-5.625h-2.03V8.05H6.75V6.275c0-2.017 1.195-3.131 3.022-3.131.876 0 1.791.157 1.791.157v1.98h-1.009c-.993 0-1.303.621-1.303 1.258v1.51h2.218l-.354 2.326H9.25V16c3.824-.604 6.75-3.934 6.75-7.951z"/></svg></a>
+                        <a href="https://www.instagram.com/realzaragoza/?hl=es" target="_blank"><svg xmlns="http://www.w3.org/2000/svg"  fill="currentColor" class="bi bi-instagram icon-instagram" viewBox="0 0 16 16"><path d="M8 0C5.829 0 5.556.01 4.703.048 3.85.088 3.269.222 2.76.42a3.917 3.917 0 0 0-1.417.923A3.927 3.927 0 0 0 .42 2.76C.222 3.268.087 3.85.048 4.7.01 5.555 0 5.827 0 8.001c0 2.172.01 2.444.048 3.297.04.852.174 1.433.372 1.942.205.526.478.972.923 1.417.444.445.89.719 1.416.923.51.198 1.09.333 1.942.372C5.555 15.99 5.827 16 8 16s2.444-.01 3.298-.048c.851-.04 1.434-.174 1.943-.372a3.916 3.916 0 0 0 1.416-.923c.445-.445.718-.891.923-1.417.197-.509.332-1.09.372-1.942C15.99 10.445 16 10.173 16 8s-.01-2.445-.048-3.299c-.04-.851-.175-1.433-.372-1.941a3.926 3.926 0 0 0-.923-1.417A3.911 3.911 0 0 0 13.24.42c-.51-.198-1.092-.333-1.943-.372C10.443.01 10.172 0 7.998 0h.003zm-.717 1.442h.718c2.136 0 2.389.007 3.232.046.78.035 1.204.166 1.486.275.373.145.64.319.92.599.28.28.453.546.598.92.11.281.24.705.275 1.485.039.843.047 1.096.047 3.231s-.008 2.389-.047 3.232c-.035.78-.166 1.203-.275 1.485a2.47 2.47 0 0 1-.599.919c-.28.28-.546.453-.92.598-.28.11-.704.24-1.485.276-.843.038-1.096.047-3.232.047s-2.39-.009-3.233-.047c-.78-.036-1.203-.166-1.485-.276a2.478 2.478 0 0 1-.92-.598 2.48 2.48 0 0 1-.6-.92c-.109-.281-.24-.705-.275-1.485-.038-.843-.046-1.096-.046-3.233 0-2.136.008-2.388.046-3.231.036-.78.166-1.204.276-1.486.145-.373.319-.64.599-.92.28-.28.546-.453.92-.598.282-.11.705-.24 1.485-.276.738-.034 1.024-.044 2.515-.045v.002zm4.988 1.328a.96.96 0 1 0 0 1.92.96.96 0 0 0 0-1.92zm-4.27 1.122a4.109 4.109 0 1 0 0 8.217 4.109 4.109 0 0 0 0-8.217zm0 1.441a2.667 2.667 0 1 1 0 5.334 2.667 2.667 0 0 1 0-5.334z"/></svg></a>
+                        
+
+
+                    </div>
+                    <div class="col">
+                        <p class="texto-footer">Copyright - Todos los derechos Reservados.© 2022</p>
+                        <p class="texto-footer">Jean Brandon Ramírez González</p>
+                        <p class="texto-footer">Orlando Emmanuel Perez Ramírez</p>
+                    </div>
+                    <div class="col">
+                        <div class="col">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="currentColor" class="bi bi-question-circle" viewBox="0 0 16 16">
+                        <path d="M8 15A7 7 0 1 1 8 1a7 7 0 0 1 0 14zm0 1A8 8 0 1 0 8 0a8 8 0 0 0 0 16z"/>
+                        <path d="M5.255 5.786a.237.237 0 0 0 .241.247h.825c.138 0 .248-.113.266-.25.09-.656.54-1.134 1.342-1.134.686 0 1.314.343 1.314 1.168 0 .635-.374.927-.965 1.371-.673.489-1.206 1.06-1.168 1.987l.003.217a.25.25 0 0 0 .25.246h.811a.25.25 0 0 0 .25-.25v-.105c0-.718.273-.927 1.01-1.486.609-.463 1.244-.977 1.244-2.056 0-1.511-1.276-2.241-2.673-2.241-1.267 0-2.655.59-2.75 2.286zm1.557 5.763c0 .533.425.927 1.01.927.609 0 1.028-.394 1.028-.927 0-.552-.42-.94-1.029-.94-.584 0-1.009.388-1.009.94z"/>
+                        </svg>
+                        <a href="preguntas.html"> Preguntas frecuentes</a>
+                    </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-kenU1KFdBIe4zVF0s0G1M5b4hcpxyD9F7jL+jjXkk+Q2h455rYXK/7HAuoJl+0I4" crossorigin="anonymous"></script>
+</body>
+</html>
